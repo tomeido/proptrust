@@ -1,0 +1,60 @@
+# ─── Node / Next.js ──────────────────────────────────────────
+node_modules/
+.next/
+out/
+dist/
+.turbo/
+*.tsbuildinfo
+
+# ─── Python / FastAPI ─────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+*.egg-info/
+.eggs/
+dist/
+build/
+*.so
+.pytest_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+coverage.xml
+test.db
+
+# ─── Foundry / Solidity ───────────────────────────────────────
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+contracts/deployments/latest.json
+
+# ─── 환경변수 (절대 커밋 금지) ────────────────────────────────
+.env
+.env.local
+.env.*.local
+backend/.env
+contracts/.env
+
+# ─── IDE / OS ─────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── 로그 ────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ─── 기타 ────────────────────────────────────────────────────
+.vercel/
+.netlify/
